@@ -4,9 +4,9 @@ C'est un annuaire basé sur une base de données MariaDB mais cela pourrait d'ad
 
 Les outils utilisés:
 
-Bash
-Dialog
-mariadb
+Bash,
+Dialog,
+mariadb,
 pGina ( pour les clients Windows)
 
 
